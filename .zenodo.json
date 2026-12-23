@@ -1,0 +1,8 @@
+{
+  "title": "drone-tilt-height-law: tilt-compensating altitude law for multirotor formations with body-fixed cameras",
+  "description": "Code and data for the study 'Choosing the height to keep the view: a tilt-compensating altitude law for multirotor formations with body-fixed cameras'. Includes the height law, the compared policies, a fast simulator, the random-flight study, and Webots controllers, scenarios and flight logs.",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": ["multirotor formation", "target enclosing", "field-of-view constraints", "altitude control", "control barrier functions", "Webots"],
+  "creators": [{"name": "Anzola Anzola, John Petearson", "orcid": "0000-0001-8503-5410"}]
+}

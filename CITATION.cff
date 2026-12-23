@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "drone-tilt-height-law: tilt-compensating altitude law for multirotor formations with body-fixed cameras"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jpanzolaa/drone-tilt-height-law"
+authors:
+  - family-names: "Anzola Anzola"
+    given-names: "John Petearson"
+    orcid: "https://orcid.org/0000-0001-8503-5410"
