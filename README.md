@@ -1,5 +1,7 @@
 # Tilt-compensating altitude law for drones with body-fixed cameras
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25579010.svg)](https://doi.org/10.5281/zenodo.25579010)
+
 Code and data for the study *"Choosing the height to keep the view: a tilt-compensating altitude law for multirotor
 formations with body-fixed cameras"* (manuscript in preparation).
 
@@ -76,6 +78,10 @@ To rebuild the video, record the frames with `FORMATION_FDT=0.08 ./run_scn.sh -f
 
 The planar filter for ground robots that this work extends is in
 [fov-enclosing-cbf](https://github.com/jpanzolaa/fov-enclosing-cbf).
+
+## Citation
+
+Please cite the archived release: doi:[10.5281/zenodo.25579010](https://doi.org/10.5281/zenodo.25579010) (see `CITATION.cff`).
 
 ## License
 
